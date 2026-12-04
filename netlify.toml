@@ -14,3 +14,11 @@
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/audio/music/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/audio/sfx/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

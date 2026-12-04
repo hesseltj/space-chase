@@ -1351,9 +1351,9 @@
  },
  {
   "voice": "narrator",
-  "key": "narrator-11cb5f65",
-  "text": "Tap ⬆️ to hop to the next stripe. Use ⬅️ and ➡️ to slide. Dodge the storms!",
-  "spoken": "Tap ⬆️ to hop to the next stripe. Use ⬅️ and ➡️ to slide. Dodge the storms!"
+  "key": "narrator-e1ba02a9",
+  "text": "Tap the up arrow to hop to the next stripe. Use the side arrows to slide. Dodge the storms!",
+  "spoken": "Tap the up arrow to hop to the next stripe. Use the side arrows to slide. Dodge the storms!"
  },
  {
   "voice": "narrator",
