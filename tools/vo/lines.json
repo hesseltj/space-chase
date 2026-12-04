@@ -1,0 +1,2588 @@
+[
+ {
+  "voice": "narrator",
+  "key": "narrator-77e58864",
+  "text": "A Mysterious Visitor",
+  "spoken": "A Mysterious Visitor"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e75812b8",
+  "text": "Meet Captain {name}, the bravest space explorer on planet Earth!",
+  "spoken": "Meet Captain, the bravest space explorer on planet Earth!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-cb4f2046",
+  "text": "Beep boop! I’m Cosmo, your robot copilot! Ready for an adventure, Captain?",
+  "spoken": "Beep boop! I'm Cosmo, your robot copilot! Ready for an adventure, Captain?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-49574eef",
+  "text": "Suddenly… WHOOSH! A strange, bubbly spaceship zooms across the sky!",
+  "spoken": "Suddenly... Whoosh! A strange, bubbly spaceship zooms across the sky!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-52cd2c2e",
+  "text": "Something falls from the ship and lands right at the Captain’s feet. Plink!",
+  "spoken": "Something falls from the ship and lands right at the Captain's feet. Plink!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-b5f70f3e",
+  "text": "A glowing seashell! And listen… it’s singing!",
+  "spoken": "A glowing seashell! And listen... it's singing!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-b5f70f3e",
+  "text": "A glowing seashell! And listen… it’s singing!",
+  "spoken": "A glowing seashell! And listen... it's singing!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-36b28c73",
+  "text": "That ship dropped it! Somebody must be missing it.",
+  "spoken": "That ship dropped it! Somebody must be missing it."
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-564516a1",
+  "text": "Then let’s give it back! To the rocket, Cosmo!",
+  "spoken": "Then let's give it back! To the rocket, Cosmo!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-564516a1",
+  "text": "Then let’s give it back! To the rocket, Cosmo!",
+  "spoken": "Then let's give it back! To the rocket, Cosmo!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-52581907",
+  "text": "3… 2… 1… BLAST OFF!",
+  "spoken": "3... 2... 1... Blast Off!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-49939a16",
+  "text": "Off Course!",
+  "spoken": "Off Course!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-37aceda0",
+  "text": "We made it to space! Look, Cosmo! Earth looks like a big blue marble!",
+  "spoken": "We made it to space! Look, Cosmo! Earth looks like a big blue marble!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-37aceda0",
+  "text": "We made it to space! Look, Cosmo! Earth looks like a big blue marble!",
+  "spoken": "We made it to space! Look, Cosmo! Earth looks like a big blue marble!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-be70623d",
+  "text": "There’s the bubble ship! Full speed ahead!",
+  "spoken": "There's the bubble ship! Full speed ahead!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a2c2fccc",
+  "text": "The rocket zooms faster… and faster… and FASTER!",
+  "spoken": "The rocket zooms faster... and faster... and Faster!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-335c7c73",
+  "text": "Uh-oh! Beep beep! We went too fast and flew way off course!",
+  "spoken": "Uh-oh! Beep beep! We went too fast and flew way off course!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-f25d3057",
+  "text": "That’s the Sun! Its gravity is pulling us in!",
+  "spoken": "That's the Sun! Its gravity is pulling us in!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-d26fccca",
+  "text": "Hold on tight, Cosmo! Fire the boosters!",
+  "spoken": "Hold on tight, Cosmo! Fire the boosters!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-d26fccca",
+  "text": "Hold on tight, Cosmo! Fire the boosters!",
+  "spoken": "Hold on tight, Cosmo! Fire the boosters!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-cd27d55c",
+  "text": "Phew!",
+  "spoken": "Phew!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-6ea4bfa3",
+  "text": "Phew! That was close! We escaped!",
+  "spoken": "Phew! That was close! We escaped!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-6ea4bfa3",
+  "text": "Phew! That was close! We escaped!",
+  "spoken": "Phew! That was close! We escaped!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9f51a185",
+  "text": "My circuits are toasty! The Sun is a giant ball of super hot, glowing gas.",
+  "spoken": "My circuits are toasty! The Sun is a giant ball of super hot, glowing gas."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-a4c22ed5",
+  "text": "Look! The bubble ship is heading to Mercury, the closest planet to the Sun!",
+  "spoken": "Look! The bubble ship is heading to Mercury, the closest planet to the Sun!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8c265959",
+  "text": "Mercury’s days are hotter than an oven, and its nights are colder than any freezer!",
+  "spoken": "Mercury's days are hotter than an oven, and its nights are colder than any freezer!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-902af4f7",
+  "text": "Let’s land the rover and look for clues. Not too hot, not too cold!",
+  "spoken": "Let's land the rover and look for clues. Not too hot, not too cold!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-902af4f7",
+  "text": "Let’s land the rover and look for clues. Not too hot, not too cold!",
+  "spoken": "Let's land the rover and look for clues. Not too hot, not too cold!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ca32a70e",
+  "text": "Into the Clouds",
+  "spoken": "Into the Clouds"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-b63d175e",
+  "text": "The aliens left Mercury! Where did they go?",
+  "spoken": "The aliens left Mercury! Where did they go?"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-b63d175e",
+  "text": "The aliens left Mercury! Where did they go?",
+  "spoken": "The aliens left Mercury! Where did they go?"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-5b53d006",
+  "text": "My scanner says… Venus! The next planet out from the Sun.",
+  "spoken": "My scanner says... Venus! The next planet out from the Sun."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a0bda77f",
+  "text": "Venus is wrapped in thick yellow clouds. You can’t see the ground at all!",
+  "spoken": "Venus is wrapped in thick yellow clouds. You can't see the ground at all!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9ee792c9",
+  "text": "No problem! Radar can see right through clouds. Beep… boop… PING!",
+  "spoken": "No problem! Radar can see right through clouds. Beep... boop... Ping!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-5701c9f7",
+  "text": "The aliens might have left a trail down there. Let’s find it!",
+  "spoken": "The aliens might have left a trail down there. Let's find it!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-5701c9f7",
+  "text": "The aliens might have left a trail down there. Let’s find it!",
+  "spoken": "The aliens might have left a trail down there. Let's find it!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-001da8e9",
+  "text": "Home Sweet Home",
+  "spoken": "Home Sweet Home"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-e29b05a8",
+  "text": "Hey, that’s Earth! Hi, everybody back home!",
+  "spoken": "Hey, that's Earth! Hi, everybody back home!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-e29b05a8",
+  "text": "Hey, that’s Earth! Hi, everybody back home!",
+  "spoken": "Hey, that's Earth! Hi, everybody back home!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-d66ec852",
+  "text": "And there’s the Moon! It goes around Earth, just like Earth goes around the Sun.",
+  "spoken": "And there's the Moon! It goes around Earth, just like Earth goes around the Sun."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-811d1bcb",
+  "text": "But the bubble ship zooms right past Earth… toward a red planet!",
+  "spoken": "But the bubble ship zooms right past Earth... toward a red planet!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-6f386a79",
+  "text": "It’s landing on Mars! After them!",
+  "spoken": "It's landing on Mars! After them!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-6f386a79",
+  "text": "It’s landing on Mars! After them!",
+  "spoken": "It's landing on Mars! After them!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9f281bbd",
+  "text": "The aliens stopped here and left glowing rocks behind. They might be clues!",
+  "spoken": "The aliens stopped here and left glowing rocks behind. They might be clues!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ca70b4d1",
+  "text": "But watch out for dust devils. They are spinning whirlwinds of red dust!",
+  "spoken": "But watch out for dust devils. They are spinning whirlwinds of red dust!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f6734da5",
+  "text": "The Giant Planet",
+  "spoken": "The Giant Planet"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-659d587d",
+  "text": "Next, the chase leads into the asteroid belt, a giant ring of space rocks!",
+  "spoken": "Next, the chase leads into the asteroid belt, a giant ring of space rocks!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-0033fb1f",
+  "text": "Dodge left! Dodge right! Beep! That was a big one!",
+  "spoken": "Dodge left! Dodge right! Beep! That was a big one!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-e4760911",
+  "text": "Whoa! What is THAT?",
+  "spoken": "Whoa! What is That?"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-e4760911",
+  "text": "Whoa! What is THAT?",
+  "spoken": "Whoa! What is That?"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-58a4ad30",
+  "text": "That’s Jupiter, the biggest planet of all! More than 1,000 Earths could fit inside it!",
+  "spoken": "That's Jupiter, the biggest planet of all! More than 1,000 Earths could fit inside it!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-15732c3e",
+  "text": "The bubble ship is on the other side of Jupiter’s stormy stripes!",
+  "spoken": "The bubble ship is on the other side of Jupiter's stormy stripes!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-ed31f9bb",
+  "text": "We have to cross the storms. Let’s go!",
+  "spoken": "We have to cross the storms. Let's go!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-ed31f9bb",
+  "text": "We have to cross the storms. Let’s go!",
+  "spoken": "We have to cross the storms. Let's go!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1d0eba3d",
+  "text": "Gone!",
+  "spoken": "Gone!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-9c56539e",
+  "text": "We made it across! Where’s the bubble ship?",
+  "spoken": "We made it across! Where's the bubble ship?"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-9c56539e",
+  "text": "We made it across! Where’s the bubble ship?",
+  "spoken": "We made it across! Where's the bubble ship?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ab6d380d",
+  "text": "The bubble ship is gone! It vanished somewhere near Jupiter and its many moons.",
+  "spoken": "The bubble ship is gone! It vanished somewhere near Jupiter and its many moons."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-96f2cb33",
+  "text": "Oh no. Beep… boop… I can’t find them on my scanner.",
+  "spoken": "Oh no. Beep... boop... I can't find them on my scanner."
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-7cc57dad",
+  "text": "Don’t give up, Cosmo! Maybe they kept flying away from the Sun.",
+  "spoken": "Don't give up, Cosmo! Maybe they kept flying away from the Sun."
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-7cc57dad",
+  "text": "Don’t give up, Cosmo! Maybe they kept flying away from the Sun.",
+  "spoken": "Don't give up, Cosmo! Maybe they kept flying away from the Sun."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7c3e9a11",
+  "text": "Good idea! Next stop: Saturn, the planet with the beautiful rings!",
+  "spoken": "Good idea! Next stop: Saturn, the planet with the beautiful rings!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8ee5c9e3",
+  "text": "Saturn’s rings are made of billions of chunks of ice and rock. Let’s zoom along them and look for clues!",
+  "spoken": "Saturn's rings are made of billions of chunks of ice and rock. Let's zoom along them and look for clues!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-08f3d16b",
+  "text": "The Sideways Planet",
+  "spoken": "The Sideways Planet"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-6c9ddc62",
+  "text": "No aliens on Saturn. But I counted SO many moons. More than 200!",
+  "spoken": "No aliens on Saturn. But I counted So many moons. More than 200!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-93770fbb",
+  "text": "Hey! That planet is lying on its side!",
+  "spoken": "Hey! That planet is lying on its side!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-93770fbb",
+  "text": "Hey! That planet is lying on its side!",
+  "spoken": "Hey! That planet is lying on its side!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-ef76f28b",
+  "text": "That’s Uranus! Long ago, something big bumped it. Now it rolls around the Sun like a ball!",
+  "spoken": "That's Uranus! Long ago, something big bumped it. Now it rolls around the Sun like a ball!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-45210dc6",
+  "text": "Uranus is an ice giant with no ground to land on. So the crew lands on Miranda, one of its icy moons.",
+  "spoken": "Uranus is an ice giant with no ground to land on. So the crew lands on Miranda, one of its icy moons."
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-444401ca",
+  "text": "It’s so slippery! Wheee!",
+  "spoken": "It's so slippery! Wheee!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-444401ca",
+  "text": "It’s so slippery! Wheee!",
+  "spoken": "It's so slippery! Wheee!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f186ec9b",
+  "text": "Windy Neptune",
+  "spoken": "Windy Neptune"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f0cde18d",
+  "text": "Far, far away, the rocket reaches Neptune, a deep blue planet.",
+  "spoken": "Far, far away, the rocket reaches Neptune, a deep blue planet."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-dbe5241f",
+  "text": "Hold on tight! Neptune has the fastest winds in the whole solar system!",
+  "spoken": "Hold on tight! Neptune has the fastest winds in the whole solar system!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-6f1555f6",
+  "text": "Cosmo, look! Is it… raining diamonds?!",
+  "spoken": "Cosmo, look! Is it... raining diamonds?!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-6f1555f6",
+  "text": "Cosmo, look! Is it… raining diamonds?!",
+  "spoken": "Cosmo, look! Is it... raining diamonds?!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-f6cdbc57",
+  "text": "Scientists think it really might rain diamonds deep inside Neptune! Let’s catch some!",
+  "spoken": "Scientists think it really might rain diamonds deep inside Neptune! Let's catch some!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-37a67cc3",
+  "text": "The Edge of Everything",
+  "spoken": "The Edge of Everything"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f6785d1e",
+  "text": "The rocket flies so far away that the Sun looks like a tiny star.",
+  "spoken": "The rocket flies so far away that the Sun looks like a tiny star."
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-854f1a2c",
+  "text": "Is that… a heart?",
+  "spoken": "Is that... a heart?"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-854f1a2c",
+  "text": "Is that… a heart?",
+  "spoken": "Is that... a heart?"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-b32fc7e7",
+  "text": "That’s Pluto! It’s a dwarf planet, and that heart is made of ice!",
+  "spoken": "That's Pluto! It's a dwarf planet, and that heart is made of ice!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-5f69232f",
+  "text": "Let’s take pictures. Maybe the aliens are hiding here!",
+  "spoken": "Let's take pictures. Maybe the aliens are hiding here!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-5f69232f",
+  "text": "Let’s take pictures. Maybe the aliens are hiding here!",
+  "spoken": "Let's take pictures. Maybe the aliens are hiding here!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-6296d820",
+  "text": "A New Idea!",
+  "spoken": "A New Idea!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-716feb30",
+  "text": "No aliens anywhere. We flew all the way to Pluto, and we still can’t find them.",
+  "spoken": "No aliens anywhere. We flew all the way to Pluto, and we still can't find them."
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-716feb30",
+  "text": "No aliens anywhere. We flew all the way to Pluto, and we still can’t find them.",
+  "spoken": "No aliens anywhere. We flew all the way to Pluto, and we still can't find them."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9aa76506",
+  "text": "Beep… Maybe we will never give the shell back.",
+  "spoken": "Beep... Maybe we will never give the shell back."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-459fb6c1",
+  "text": "Just then, the shell starts to sing again. Drip… drip… A drop of water falls out!",
+  "spoken": "Just then, the shell starts to sing again. Drip... drip... A drop of water falls out!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-841881f5",
+  "text": "Wait a minute! The shell is wet… and salty! Like the ocean!",
+  "spoken": "Wait a minute! The shell is wet... and salty! Like the ocean!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-841881f5",
+  "text": "Wait a minute! The shell is wet… and salty! Like the ocean!",
+  "spoken": "Wait a minute! The shell is wet... and salty! Like the ocean!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-a9145ee6",
+  "text": "An ocean in space? Searching… beep… boop… FOUND IT! Jupiter’s moon Europa has a salty ocean under its ice!",
+  "spoken": "An ocean in space? Searching... beep... boop... Found It! Jupiter's moon Europa has a salty ocean under its ice!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-c546cc44",
+  "text": "And we lost the aliens near Jupiter! They didn’t fly away. They went HOME!",
+  "spoken": "And we lost the aliens near Jupiter! They didn't fly away. They went Home!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-c546cc44",
+  "text": "And we lost the aliens near Jupiter! They didn’t fly away. They went HOME!",
+  "spoken": "And we lost the aliens near Jupiter! They didn't fly away. They went Home!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-4cd060f3",
+  "text": "Turn the rocket around! Next stop: Europa!",
+  "spoken": "Turn the rocket around! Next stop: Europa!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fda52ae0",
+  "text": "Europa is covered in a thick shell of ice. To find the ocean, the crew will have to drill right through it!",
+  "spoken": "Europa is covered in a thick shell of ice. To find the ocean, the crew will have to drill right through it!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ce23fd48",
+  "text": "The Bloops of Europa",
+  "spoken": "The Bloops of Europa"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f4ac91ac",
+  "text": "Deep under the ice, the dark ocean glows with a thousand lights. It’s a city!",
+  "spoken": "Deep under the ice, the dark ocean glows with a thousand lights. It's a city!"
+ },
+ {
+  "voice": "bloops",
+  "key": "bloops-ccaaa0d6",
+  "text": "Bloop bloop! Visitors from Earth!",
+  "spoken": "Bloop bloop! Visitors from Earth!"
+ },
+ {
+  "voice": "zib",
+  "key": "zib-c29dc906",
+  "text": "Hi! I’m Zib! I was flying that bubble ship. I took a trip to see all the planets!",
+  "spoken": "Hi! I'm Zib! I was flying that bubble ship. I took a trip to see all the planets!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-dfa08f08",
+  "text": "We chased you all the way to Pluto! You dropped this.",
+  "spoken": "We chased you all the way to Pluto! You dropped this."
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-dfa08f08",
+  "text": "We chased you all the way to Pluto! You dropped this.",
+  "spoken": "We chased you all the way to Pluto! You dropped this."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ce7c9b8e",
+  "text": "A tiny Bloop zooms over. It’s Pip, Zib’s little brother!",
+  "spoken": "A tiny Bloop zooms over. It's Pip, Zib's little brother!"
+ },
+ {
+  "voice": "pip",
+  "key": "pip-73cd0b04",
+  "text": "My singing shell! I can’t fall asleep without it!",
+  "spoken": "My singing shell! I can't fall asleep without it!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3a8580da",
+  "text": "The shell sings its sweetest song, and the whole city dances!",
+  "spoken": "The shell sings its sweetest song, and the whole city dances!"
+ },
+ {
+  "voice": "zib",
+  "key": "zib-a9616a96",
+  "text": "Thank you, Captain {name} and Cosmo! You are real space explorers!",
+  "spoken": "Thank you, Captain and Cosmo! You are real space explorers!"
+ },
+ {
+  "voice": "pip",
+  "key": "pip-215855f2",
+  "text": "Can I come visit you on Earth someday?",
+  "spoken": "Can I come visit you on Earth someday?"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-5b235791",
+  "text": "Anytime, Pip! You can be my space buddy!",
+  "spoken": "Anytime, Pip! You can be my space buddy!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-5b235791",
+  "text": "Anytime, Pip! You can be my space buddy!",
+  "spoken": "Anytime, Pip! You can be my space buddy!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-28489601",
+  "text": "Scientists really do think Europa has a hidden ocean. Nobody knows yet if anything lives there. Maybe someday YOU will find out!",
+  "spoken": "Scientists really do think Europa has a hidden ocean. Nobody knows yet if anything lives there. Maybe someday You will find out!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f7ee9777",
+  "text": "Earth",
+  "spoken": "Earth"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-50c8389b",
+  "text": "Blast Off!",
+  "spoken": "Blast Off!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bb970244",
+  "text": "Drag to steer the rocket. Grab the stars for fuel and dodge everything else!",
+  "spoken": "Drag to steer the rocket. Grab the stars for fuel and dodge everything else!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-c0061a88",
+  "text": "Earth is our home planet. It is the only place we know of with living things!",
+  "spoken": "Earth is our home planet. It is the only place we know of with living things!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e6ed1201",
+  "text": "Most of Earth is covered in water.",
+  "spoken": "Most of Earth is covered in water."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8c5100d9",
+  "text": "Space begins about 62 miles straight up.",
+  "spoken": "Space begins about 62 miles straight up."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-cf3fff8a",
+  "text": "Clouds and weather live in the lowest layer of air.",
+  "spoken": "Clouds and weather live in the lowest layer of air."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-ce9eeb44",
+  "text": "Big airplanes fly about 6 miles high.",
+  "spoken": "Big airplanes fly about 6 miles high."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-d0053fcf",
+  "text": "Weather balloons float up more than 20 miles!",
+  "spoken": "Weather balloons float up more than 20 miles!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-52381e8e",
+  "text": "Shooting stars are space rocks burning up in the air!",
+  "spoken": "Shooting stars are space rocks burning up in the air!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-b23090b8",
+  "text": "62 miles up. Welcome to space!",
+  "spoken": "62 miles up. Welcome to space!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-5a9fcb52",
+  "text": "The Space Station circles Earth 250 miles up. It goes all the way around in 90 minutes!",
+  "spoken": "The Space Station circles Earth 250 miles up. It goes all the way around in 90 minutes!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-268ed549",
+  "text": "The only planet we know of with living things, like you!",
+  "spoken": "The only planet we know of with living things, like you!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8bc3806e",
+  "text": "What covers most of Earth?",
+  "spoken": "What covers most of Earth?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d63556b0",
+  "text": "Water",
+  "spoken": "Water"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3e40cd83",
+  "text": "Sand",
+  "spoken": "Sand"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bddf52f2",
+  "text": "Trees",
+  "spoken": "Trees"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b11ee1ce",
+  "text": "About 7 out of every 10 parts of Earth’s surface are water!",
+  "spoken": "About 7 out of every 10 parts of Earth's surface are water!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-cc1a969e",
+  "text": "About how high up does space begin?",
+  "spoken": "About how high up does space begin?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7cc920e5",
+  "text": "62 miles (100 km)",
+  "spoken": "62 miles (100 kilometers)"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8ad54911",
+  "text": "1 mile",
+  "spoken": "1 mile"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-994266ea",
+  "text": "10,000 miles",
+  "spoken": "10,000 miles"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-883b0131",
+  "text": "Space starts about 62 miles up. Scientists call that line the Kármán line.",
+  "spoken": "Space starts about 62 miles up. Scientists call that line the Kármán line."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-77dda1da",
+  "text": "The Sun",
+  "spoken": "The Sun"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ac544895",
+  "text": "Solar Escape",
+  "spoken": "Solar Escape"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8c454a94",
+  "text": "Hold to fire the boosters. Let go to drift down. Don’t touch the Sun or the flares!",
+  "spoken": "Hold to fire the boosters. Let go to drift down. Don't touch the Sun or the flares!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e7458157",
+  "text": "The Sun is a star, the closest star to Earth!",
+  "spoken": "The Sun is a star, the closest star to Earth!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-90b77440",
+  "text": "It is a giant ball of super hot, glowing gas.",
+  "spoken": "It is a giant ball of super hot, glowing gas."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f3536e41",
+  "text": "Its gravity holds all the planets in their paths.",
+  "spoken": "Its gravity holds all the planets in their paths."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c663972c",
+  "text": "The Sun is a star. It is the closest star to Earth!",
+  "spoken": "The Sun is a star. It is the closest star to Earth!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c226a163",
+  "text": "More than a million Earths could fit inside the Sun!",
+  "spoken": "More than a million Earths could fit inside the Sun!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7658181d",
+  "text": "Solar flares are giant bursts of energy from the Sun.",
+  "spoken": "Solar flares are giant bursts of energy from the Sun."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7545c6af",
+  "text": "Sunlight takes about 8 minutes to reach Earth.",
+  "spoken": "Sunlight takes about 8 minutes to reach Earth."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-63538c75",
+  "text": "Its light takes about 8 minutes to reach Earth.",
+  "spoken": "Its light takes about 8 minutes to reach Earth."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-377725ed",
+  "text": "What is the Sun?",
+  "spoken": "What is the Sun?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e69fc2ac",
+  "text": "A star",
+  "spoken": "A star"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f0151a46",
+  "text": "A planet",
+  "spoken": "A planet"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-57148035",
+  "text": "A moon",
+  "spoken": "A moon"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-94800c8a",
+  "text": "The Sun is a star. It looks bigger than other stars because it is so close!",
+  "spoken": "The Sun is a star. It looks bigger than other stars because it is so close!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-58c632fc",
+  "text": "How long does sunlight take to reach Earth?",
+  "spoken": "How long does sunlight take to reach Earth?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ac4e6f2f",
+  "text": "About 8 minutes",
+  "spoken": "About 8 minutes"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e192b7ca",
+  "text": "8 seconds",
+  "spoken": "8 seconds"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b78631ea",
+  "text": "8 days",
+  "spoken": "8 days"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-2d2be9fd",
+  "text": "Light is super fast, but the Sun is 93 million miles away!",
+  "spoken": "Light is super fast, but the Sun is 93 million miles away!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-88e6542e",
+  "text": "Mercury",
+  "spoken": "Mercury"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-88d5de61",
+  "text": "Twilight Drive",
+  "spoken": "Twilight Drive"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e5554c35",
+  "text": "Drag up and down to keep the rover on the purple path. Not too hot, not too cold!",
+  "spoken": "Drag up and down to keep the rover on the purple path. Not too hot, not too cold!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b6920726",
+  "text": "Mercury is the closest planet to the Sun.",
+  "spoken": "Mercury is the closest planet to the Sun."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0ccc001d",
+  "text": "It has almost no air, so it can’t hold in heat.",
+  "spoken": "It has almost no air, so it can't hold in heat."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ae3ef7b0",
+  "text": "Its days are super hot and its nights are super cold!",
+  "spoken": "Its days are super hot and its nights are super cold!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c1921877",
+  "text": "Mercury is the closest planet to the Sun!",
+  "spoken": "Mercury is the closest planet to the Sun!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c526bd3d",
+  "text": "No air blanket means super hot days and super cold nights.",
+  "spoken": "No air blanket means super hot days and super cold nights."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e57a2689",
+  "text": "A year on Mercury is only 88 days!",
+  "spoken": "A year on Mercury is only 88 days!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e157d9ab",
+  "text": "Mercury is covered in craters, like our Moon.",
+  "spoken": "Mercury is covered in craters, like our Moon."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a2bacb18",
+  "text": "It is the smallest planet, just a bit bigger than our Moon.",
+  "spoken": "It is the smallest planet, just a bit bigger than our Moon."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-90248f28",
+  "text": "Mercury has no air blanket. At night it gets super…",
+  "spoken": "Mercury has no air blanket. At night it gets super..."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-6a72bc2f",
+  "text": "Cold",
+  "spoken": "Cold"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-614e3f74",
+  "text": "Hot",
+  "spoken": "Hot"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fc726c3e",
+  "text": "Rainy",
+  "spoken": "Rainy"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d1894e56",
+  "text": "Without air to hold in the heat, Mercury’s nights get freezing cold!",
+  "spoken": "Without air to hold in the heat, Mercury's nights get freezing cold!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a0b7547b",
+  "text": "Why does Mercury get so cold at night?",
+  "spoken": "Why does Mercury get so cold at night?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-27f94ea2",
+  "text": "It has no air to hold in heat",
+  "spoken": "It has no air to hold in heat"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b6bdd2aa",
+  "text": "It is far from the Sun",
+  "spoken": "It is far from the Sun"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-00e19c2b",
+  "text": "It has snow clouds",
+  "spoken": "It has snow clouds"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-36ac9215",
+  "text": "Air works like a blanket. Mercury has almost none, so its heat escapes into space.",
+  "spoken": "Air works like a blanket. Mercury has almost none, so its heat escapes into space."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-47579146",
+  "text": "Venus",
+  "spoken": "Venus"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3c7bea42",
+  "text": "Cloud Radar",
+  "spoken": "Cloud Radar"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b3207939",
+  "text": "Tap to send a radar ping. Follow the hints to find the glowing alien bubbles!",
+  "spoken": "Tap to send a radar ping. Follow the hints to find the glowing alien bubbles!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7ec2699b",
+  "text": "Venus is the hottest planet, even hotter than Mercury!",
+  "spoken": "Venus is the hottest planet, even hotter than Mercury!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d4424b44",
+  "text": "Thick clouds hide its ground and trap the heat.",
+  "spoken": "Thick clouds hide its ground and trap the heat."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d49f3c5e",
+  "text": "Venus spins backwards, so the Sun rises in the west!",
+  "spoken": "Venus spins backwards, so the Sun rises in the west!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7ec2699b",
+  "text": "Venus is the hottest planet, even hotter than Mercury!",
+  "spoken": "Venus is the hottest planet, even hotter than Mercury!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-084261b9",
+  "text": "Its thick clouds trap heat like a giant blanket.",
+  "spoken": "Its thick clouds trap heat like a giant blanket."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-8aaf3dd8",
+  "text": "Radar can see through clouds. That’s how scientists made maps of Venus!",
+  "spoken": "Radar can see through clouds. That's how scientists made maps of Venus!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-d49f3c5e",
+  "text": "Venus spins backwards, so the Sun rises in the west!",
+  "spoken": "Venus spins backwards, so the Sun rises in the west!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-aed59671",
+  "text": "One spin of Venus takes longer than one trip around the Sun!",
+  "spoken": "One spin of Venus takes longer than one trip around the Sun!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-1714db39",
+  "text": "Venus is the brightest planet in our night sky.",
+  "spoken": "Venus is the brightest planet in our night sky."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-1e6086b1",
+  "text": "Venus has more volcanoes than any other planet!",
+  "spoken": "Venus has more volcanoes than any other planet!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-aed59671",
+  "text": "One spin of Venus takes longer than one trip around the Sun!",
+  "spoken": "One spin of Venus takes longer than one trip around the Sun!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-c5bb71be",
+  "text": "Why can’t we see the ground on Venus?",
+  "spoken": "Why can't we see the ground on Venus?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-14b22194",
+  "text": "Thick clouds",
+  "spoken": "Thick clouds"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-efc20b9e",
+  "text": "Deep oceans",
+  "spoken": "Deep oceans"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7ec15517",
+  "text": "Tall trees",
+  "spoken": "Tall trees"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4ee8e0fc",
+  "text": "Venus is wrapped in thick clouds. Radar can see right through them!",
+  "spoken": "Venus is wrapped in thick clouds. Radar can see right through them!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8d0407a7",
+  "text": "Why is Venus hotter than Mercury?",
+  "spoken": "Why is Venus hotter than Mercury?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-79fb9876",
+  "text": "Thick clouds trap the heat",
+  "spoken": "Thick clouds trap the heat"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-45c060f6",
+  "text": "It is closer to the Sun",
+  "spoken": "It is closer to the Sun"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e6422a88",
+  "text": "It is made of lava",
+  "spoken": "It is made of lava"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a64ae41e",
+  "text": "Mercury is closer to the Sun, but Venus’s thick air traps heat like a blanket.",
+  "spoken": "Mercury is closer to the Sun, but Venus's thick air traps heat like a blanket."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-465aa188",
+  "text": "Mars",
+  "spoken": "Mars"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-abece2a9",
+  "text": "Rover Rock Hunt",
+  "spoken": "Rover Rock Hunt"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f0c4312c",
+  "text": "Tap or drag to drive the rover. Grab the glowing rocks and steer clear of the dust devils!",
+  "spoken": "Tap or drag to drive the rover. Grab the glowing rocks and steer clear of the dust devils!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1821a799",
+  "text": "Mars is called the Red Planet.",
+  "spoken": "Mars is called the Red Planet."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fbd4b916",
+  "text": "Its dust is full of rust. That makes it red!",
+  "spoken": "Its dust is full of rust. That makes it red!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-833d0d89",
+  "text": "Robot rovers are exploring Mars right now.",
+  "spoken": "Robot rovers are exploring Mars right now."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-fa0e1782",
+  "text": "Mars is red because its dust has rust in it!",
+  "spoken": "Mars is red because its dust has rust in it!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-5185bde8",
+  "text": "Olympus Mons on Mars is the biggest volcano in the solar system!",
+  "spoken": "Olympus Mons on Mars is the biggest volcano in the solar system!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-2ddb13bd",
+  "text": "Mars has two little moons, Phobos and Deimos.",
+  "spoken": "Mars has two little moons, Phobos and Deimos."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-b69866c7",
+  "text": "Dust storms on Mars can cover the whole planet!",
+  "spoken": "Dust storms on Mars can cover the whole planet!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c3b20927",
+  "text": "Robots called rovers explore Mars for us.",
+  "spoken": "Robots called rovers explore Mars for us."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-44dff250",
+  "text": "You could jump almost 3 times higher on Mars!",
+  "spoken": "You could jump almost 3 times higher on Mars!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-208178de",
+  "text": "Sunsets on Mars look blue!",
+  "spoken": "Sunsets on Mars look blue!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0657bf3e",
+  "text": "Olympus Mons is the biggest volcano in the solar system!",
+  "spoken": "Olympus Mons is the biggest volcano in the solar system!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8330ea98",
+  "text": "Why is Mars red?",
+  "spoken": "Why is Mars red?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-2f0f4dd6",
+  "text": "Rusty dust",
+  "spoken": "Rusty dust"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-684ca568",
+  "text": "Strawberries",
+  "spoken": "Strawberries"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0ed762f9",
+  "text": "Fire",
+  "spoken": "Fire"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-34fa437b",
+  "text": "Mars dust has iron in it that rusted, just like an old bike!",
+  "spoken": "Mars dust has iron in it that rusted, just like an old bike!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8e0bc2c6",
+  "text": "What is Olympus Mons?",
+  "spoken": "What is Olympus Mons?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-239c8bd1",
+  "text": "The biggest volcano in the solar system",
+  "spoken": "The biggest volcano in the solar system"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0344df4f",
+  "text": "A giant ocean",
+  "spoken": "A giant ocean"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-c5e3f47f",
+  "text": "A moon of Mars",
+  "spoken": "A moon of Mars"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d163a10a",
+  "text": "Olympus Mons is about 2½ times as tall as Mount Everest!",
+  "spoken": "Olympus Mons is about 2 and a half times as tall as Mount Everest!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-36f1a1e6",
+  "text": "Jupiter",
+  "spoken": "Jupiter"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fbc7dd5e",
+  "text": "Storm Crossing",
+  "spoken": "Storm Crossing"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e1ba02a9",
+  "text": "Tap the up arrow to hop to the next stripe. Use the side arrows to slide. Dodge the storms!",
+  "spoken": "Tap the up arrow to hop to the next stripe. Use the side arrows to slide. Dodge the storms!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-04b26438",
+  "text": "Jupiter is the biggest planet.",
+  "spoken": "Jupiter is the biggest planet."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9359fb3a",
+  "text": "It is a gas giant. There is no ground to stand on!",
+  "spoken": "It is a gas giant. There is no ground to stand on!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1483bc80",
+  "text": "Its Great Red Spot is a storm bigger than Earth.",
+  "spoken": "Its Great Red Spot is a storm bigger than Earth."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-298a1477",
+  "text": "Jupiter is the biggest planet in the solar system!",
+  "spoken": "Jupiter is the biggest planet in the solar system!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c6c073a7",
+  "text": "Jupiter’s stripes are clouds blown by super fast winds.",
+  "spoken": "Jupiter's stripes are clouds blown by super fast winds."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9fb84fda",
+  "text": "The Great Red Spot is a storm bigger than Earth!",
+  "spoken": "The Great Red Spot is a storm bigger than Earth!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e014714f",
+  "text": "Jupiter has no ground. It is a giant ball of gas!",
+  "spoken": "Jupiter has no ground. It is a giant ball of gas!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-883c6da7",
+  "text": "A day on Jupiter lasts only about 10 hours!",
+  "spoken": "A day on Jupiter lasts only about 10 hours!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-46a3de6c",
+  "text": "More than 1,300 Earths could fit inside Jupiter!",
+  "spoken": "More than 1,300 Earths could fit inside Jupiter!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-266e7969",
+  "text": "What is the Great Red Spot?",
+  "spoken": "What is the Great Red Spot?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7c18081c",
+  "text": "A giant storm",
+  "spoken": "A giant storm"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-804226ce",
+  "text": "A volcano",
+  "spoken": "A volcano"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-68cbc78a",
+  "text": "A pizza",
+  "spoken": "A pizza"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3672ecf2",
+  "text": "It is a storm bigger than Earth, and it has been swirling for hundreds of years!",
+  "spoken": "It is a storm bigger than Earth, and it has been swirling for hundreds of years!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-92ae5550",
+  "text": "About how many Earths could fit inside Jupiter?",
+  "spoken": "About how many Earths could fit inside Jupiter?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-63c4477c",
+  "text": "More than 1,000",
+  "spoken": "More than 1,000"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-370cabd5",
+  "text": "2",
+  "spoken": "2"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1beb2a44",
+  "text": "10",
+  "spoken": "10"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7b03fa62",
+  "text": "Jupiter is huge! More than 1,300 Earths could fit inside it.",
+  "spoken": "Jupiter is huge! More than 1,300 Earths could fit inside it."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9f96d616",
+  "text": "Saturn",
+  "spoken": "Saturn"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e1b22627",
+  "text": "Ring Runner",
+  "spoken": "Ring Runner"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ba6a2a0e",
+  "text": "Tap the left or right side to switch lanes. Grab the ice and dodge the rocks!",
+  "spoken": "Tap the left or right side to switch lanes. Grab the ice and dodge the rocks!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b5a24a54",
+  "text": "Saturn is famous for its beautiful rings.",
+  "spoken": "Saturn is famous for its beautiful rings."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0ba61542",
+  "text": "The rings are billions of chunks of ice and rock.",
+  "spoken": "The rings are billions of chunks of ice and rock."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-518e4cf9",
+  "text": "Saturn has more moons than any other planet!",
+  "spoken": "Saturn has more moons than any other planet!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-4a73d185",
+  "text": "Saturn’s rings are made of ice and rock!",
+  "spoken": "Saturn's rings are made of ice and rock!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c1f0ace2",
+  "text": "Some ring pieces are as tiny as sand. Some are as big as a house!",
+  "spoken": "Some ring pieces are as tiny as sand. Some are as big as a house!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7bb741e6",
+  "text": "Saturn is so light it could float in a giant bathtub!",
+  "spoken": "Saturn is so light it could float in a giant bathtub!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-a820ec29",
+  "text": "Saturn has more than 200 moons!",
+  "spoken": "Saturn has more than 200 moons!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-f2224172",
+  "text": "The rings are super wide but super thin.",
+  "spoken": "The rings are super wide but super thin."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7bb741e6",
+  "text": "Saturn is so light it could float in a giant bathtub!",
+  "spoken": "Saturn is so light it could float in a giant bathtub!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-98d339ec",
+  "text": "What are Saturn’s rings made of?",
+  "spoken": "What are Saturn's rings made of?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-99eac7c2",
+  "text": "Ice and rock",
+  "spoken": "Ice and rock"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9a0e3efe",
+  "text": "Candy",
+  "spoken": "Candy"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-90895cdd",
+  "text": "Balloons",
+  "spoken": "Balloons"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-57de0f51",
+  "text": "The rings are billions of ice and rock pieces, from tiny grains to chunks as big as a house!",
+  "spoken": "The rings are billions of ice and rock pieces, from tiny grains to chunks as big as a house!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d850b537",
+  "text": "Saturn is so light that it could…",
+  "spoken": "Saturn is so light that it could..."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d48bb2aa",
+  "text": "Float in a giant bathtub",
+  "spoken": "Float in a giant bathtub"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1a130011",
+  "text": "Fly like a balloon",
+  "spoken": "Fly like a balloon"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-215ff964",
+  "text": "Bounce like a ball",
+  "spoken": "Bounce like a ball"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f1a67b2b",
+  "text": "Saturn is made mostly of light gases, so it is less dense than water!",
+  "spoken": "Saturn is made mostly of light gases, so it is less dense than water!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4ce0122d",
+  "text": "Uranus",
+  "spoken": "Uranus"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4d209595",
+  "text": "Ice Slide",
+  "spoken": "Ice Slide"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-10de9d60",
+  "text": "Swipe or tap an arrow. You slide until you bump into a rock! Reach the glowing portal.",
+  "spoken": "Swipe or tap an arrow. You slide until you bump into a rock! Reach the glowing portal."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0adccaf8",
+  "text": "Uranus is tipped over on its side!",
+  "spoken": "Uranus is tipped over on its side!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1a3f3805",
+  "text": "It is an ice giant with no solid ground, so we’ll land on its icy moon Miranda.",
+  "spoken": "It is an ice giant with no solid ground, so we'll land on its icy moon Miranda."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-5a9b709f",
+  "text": "Uranus has the coldest air of any planet.",
+  "spoken": "Uranus has the coldest air of any planet."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-a31c4d6a",
+  "text": "Uranus is tipped on its side. It rolls around the Sun like a ball!",
+  "spoken": "Uranus is tipped on its side. It rolls around the Sun like a ball!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7aa4e1fa",
+  "text": "Methane gas makes Uranus look blue-green.",
+  "spoken": "Methane gas makes Uranus look blue-green."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-ac3d2584",
+  "text": "Miranda has the tallest cliff in the solar system!",
+  "spoken": "Miranda has the tallest cliff in the solar system!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-f629a17a",
+  "text": "A year on Uranus lasts 84 Earth years!",
+  "spoken": "A year on Uranus lasts 84 Earth years!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-70719dda",
+  "text": "It rolls around the Sun on its side, like a ball!",
+  "spoken": "It rolls around the Sun on its side, like a ball!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b707b54a",
+  "text": "What is special about Uranus?",
+  "spoken": "What is special about Uranus?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-031799be",
+  "text": "It rolls on its side",
+  "spoken": "It rolls on its side"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bd0fc570",
+  "text": "It is shaped like a box",
+  "spoken": "It is shaped like a box"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a9a2e19e",
+  "text": "It is the hottest planet",
+  "spoken": "It is the hottest planet"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-21c497ec",
+  "text": "Long ago, something huge probably bumped Uranus and tipped it over!",
+  "spoken": "Long ago, something huge probably bumped Uranus and tipped it over!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4beb0f8c",
+  "text": "What makes Uranus look blue-green?",
+  "spoken": "What makes Uranus look blue-green?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8adf17d2",
+  "text": "Methane gas",
+  "spoken": "Methane gas"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-25681d00",
+  "text": "Oceans on top",
+  "spoken": "Oceans on top"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-46e654b5",
+  "text": "Blue paint",
+  "spoken": "Blue paint"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-94770c68",
+  "text": "Methane gas in its air soaks up red light, so Uranus looks blue-green.",
+  "spoken": "Methane gas in its air soaks up red light, so Uranus looks blue-green."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-c2ccb352",
+  "text": "Neptune",
+  "spoken": "Neptune"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-24b09413",
+  "text": "Diamond Rain",
+  "spoken": "Diamond Rain"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4cd28dd0",
+  "text": "Drag to move the ship. Catch the diamonds, and watch which way the wind blows!",
+  "spoken": "Drag to move the ship. Catch the diamonds, and watch which way the wind blows!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-898c30bb",
+  "text": "Neptune is the farthest planet from the Sun.",
+  "spoken": "Neptune is the farthest planet from the Sun."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8d36ea5f",
+  "text": "It has the fastest winds in the solar system!",
+  "spoken": "It has the fastest winds in the solar system!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9dfcdf76",
+  "text": "Scientists think it may rain diamonds deep inside!",
+  "spoken": "Scientists think it may rain diamonds deep inside!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7f09d201",
+  "text": "Neptune has the fastest winds in the solar system!",
+  "spoken": "Neptune has the fastest winds in the solar system!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-5d7b4bb7",
+  "text": "Scientists think it might rain diamonds deep inside Neptune!",
+  "spoken": "Scientists think it might rain diamonds deep inside Neptune!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-1ff4e209",
+  "text": "Neptune was found using math before anyone saw it!",
+  "spoken": "Neptune was found using math before anyone saw it!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e5573db4",
+  "text": "One year on Neptune lasts 165 Earth years!",
+  "spoken": "One year on Neptune lasts 165 Earth years!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-702b9efc",
+  "text": "Neptune’s biggest moon, Triton, goes around backwards!",
+  "spoken": "Neptune's biggest moon, Triton, goes around backwards!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1cf04f53",
+  "text": "Its winds blow faster than 1,200 miles per hour (2,000 km/h)!",
+  "spoken": "Its winds blow faster than 1,200 miles per hour (2,000 kilometers an hour)!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0ce9bf6b",
+  "text": "Neptune has the fastest…",
+  "spoken": "Neptune has the fastest..."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b6b38b3c",
+  "text": "Winds",
+  "spoken": "Winds"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3009c6db",
+  "text": "Snails",
+  "spoken": "Snails"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-15554cf6",
+  "text": "Cars",
+  "spoken": "Cars"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9efdc8aa",
+  "text": "Neptune’s winds blow faster than a jet plane!",
+  "spoken": "Neptune's winds blow faster than a jet plane!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-30352ec0",
+  "text": "How was Neptune first found?",
+  "spoken": "How was Neptune first found?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ac83f74f",
+  "text": "Using math",
+  "spoken": "Using math"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-103c1eae",
+  "text": "A kid with binoculars",
+  "spoken": "A kid with binoculars"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-1df23327",
+  "text": "An astronaut flew there",
+  "spoken": "An astronaut flew there"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-5895335d",
+  "text": "Scientists used math to predict where Neptune was, then spotted it with a telescope in 1846!",
+  "spoken": "Scientists used math to predict where Neptune was, then spotted it with a telescope in 1846!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8979a76d",
+  "text": "Pluto",
+  "spoken": "Pluto"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d113d117",
+  "text": "Photo Flyby",
+  "spoken": "Photo Flyby"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-51a86370",
+  "text": "Tap SNAP when each thing is in the middle of the camera!",
+  "spoken": "Tap Snap when each thing is in the middle of the camera!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-dc88545e",
+  "text": "Pluto is a dwarf planet, smaller than our Moon.",
+  "spoken": "Pluto is a dwarf planet, smaller than our Moon."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-6d69f5de",
+  "text": "It has a giant heart made of ice!",
+  "spoken": "It has a giant heart made of ice!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-de432775",
+  "text": "A spacecraft called New Horizons took the first close-up pictures in 2015.",
+  "spoken": "A spacecraft called New Horizons took the first close-up pictures in 2015."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4ea14775",
+  "text": "Pluto was named by an 11-year-old girl named Venetia in 1930!",
+  "spoken": "Pluto was named by an 11-year-old girl named Venetia in 1930!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f8792492",
+  "text": "What shape is on Pluto?",
+  "spoken": "What shape is on Pluto?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-39f56dc8",
+  "text": "A heart",
+  "spoken": "A heart"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-823c0b40",
+  "text": "A triangle",
+  "spoken": "A triangle"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a1ac1c08",
+  "text": "Pluto’s heart is a giant field of frozen ice!",
+  "spoken": "Pluto's heart is a giant field of frozen ice!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4c73d8c5",
+  "text": "Who named Pluto?",
+  "spoken": "Who named Pluto?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0f8c8304",
+  "text": "An 11-year-old girl",
+  "spoken": "An 11-year-old girl"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0afc15e3",
+  "text": "A king",
+  "spoken": "A king"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-08637b1c",
+  "text": "A robot",
+  "spoken": "A robot"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-2567ac08",
+  "text": "Venetia Burney was 11 when she suggested the name Pluto in 1930.",
+  "spoken": "Venetia Burney was 11 when she suggested the name Pluto in 1930."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d8dcbe9b",
+  "text": "Europa",
+  "spoken": "Europa"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fff5af1f",
+  "text": "Deep Dive",
+  "spoken": "Deep Dive"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8f3d8fb1",
+  "text": "Tap fast to drill through the ice. Then drag to steer the submarine and follow the glowing lights!",
+  "spoken": "Tap fast to drill through the ice. Then drag to steer the submarine and follow the glowing lights!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f9aa7ff7",
+  "text": "Europa is one of Jupiter’s moons.",
+  "spoken": "Europa is one of Jupiter's moons."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-81bf4e89",
+  "text": "It is covered in a thick shell of ice.",
+  "spoken": "It is covered in a thick shell of ice."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-00072442",
+  "text": "Scientists think a giant ocean is hiding under the ice!",
+  "spoken": "Scientists think a giant ocean is hiding under the ice!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-fc344cdf",
+  "text": "Europa is covered in a thick shell of ice!",
+  "spoken": "Europa is covered in a thick shell of ice!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-90d44673",
+  "text": "The cracks in Europa’s ice look like a giant puzzle.",
+  "spoken": "The cracks in Europa's ice look like a giant puzzle."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9fc31da7",
+  "text": "Under the ice is a giant salty ocean!",
+  "spoken": "Under the ice is a giant salty ocean!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-34194eae",
+  "text": "Europa may have twice as much water as all of Earth’s oceans!",
+  "spoken": "Europa may have twice as much water as all of Earth's oceans!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-fc73a507",
+  "text": "A spacecraft called Europa Clipper is flying to Europa right now!",
+  "spoken": "A spacecraft called Europa Clipper is flying to Europa right now!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3868454f",
+  "text": "Its hidden ocean may hold twice as much water as all of Earth’s oceans!",
+  "spoken": "Its hidden ocean may hold twice as much water as all of Earth's oceans!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-56d7d946",
+  "text": "What is hiding under Europa’s ice?",
+  "spoken": "What is hiding under Europa's ice?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0854ddb0",
+  "text": "An ocean",
+  "spoken": "An ocean"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fb030f7b",
+  "text": "Lava",
+  "spoken": "Lava"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bd20ff39",
+  "text": "Chocolate",
+  "spoken": "Chocolate"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a86a4647",
+  "text": "Scientists think a salty ocean is hiding under Europa’s ice!",
+  "spoken": "Scientists think a salty ocean is hiding under Europa's ice!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-850c0230",
+  "text": "Which spacecraft is on its way to Europa?",
+  "spoken": "Which spacecraft is on its way to Europa?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bdf454ee",
+  "text": "Europa Clipper",
+  "spoken": "Europa Clipper"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8c4d0a22",
+  "text": "The Titanic",
+  "spoken": "The Titanic"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-a50d3764",
+  "text": "Apollo 11",
+  "spoken": "Apollo 11"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-6838adc0",
+  "text": "Europa Clipper launched in 2024 and will reach Jupiter in 2030.",
+  "spoken": "Europa Clipper launched in 2024 and will reach Jupiter in 2030."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-001cf9f7",
+  "text": "Welcome to Space Chase!",
+  "spoken": "Welcome to Space Chase!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f6bf693e",
+  "text": "Who is flying today?",
+  "spoken": "Who is flying today?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-c34cf141",
+  "text": "Let’s make a new captain! What’s your name?",
+  "spoken": "Let's make a new captain! What's your name?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f63c5cf8",
+  "text": "Now pick how your captain looks!",
+  "spoken": "Now pick how your captain looks!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4d62bdfa",
+  "text": "How old are you?",
+  "spoken": "How old are you?"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-70fec559",
+  "text": "Which voice sounds like you?",
+  "spoken": "Which voice sounds like you?"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7ad80aa2",
+  "text": "Looking great, Captain! Let’s go!",
+  "spoken": "Looking great, Captain! Let's go!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-8b02e37d",
+  "text": "Tap Earth to start your first mission!",
+  "spoken": "Tap Earth to start your first mission!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fe616bc2",
+  "text": "You finished every mission! Amazing, Captain!",
+  "spoken": "You finished every mission! Amazing, Captain!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-7f2bc225",
+  "text": "A mystery! Keep exploring to find out.",
+  "spoken": "A mystery! Keep exploring to find out."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-09e5cceb",
+  "text": "Finish the mission before this one first!",
+  "spoken": "Finish the mission before this one first!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-187ac715",
+  "text": "Where did the bubble ship go?",
+  "spoken": "Where did the bubble ship go?"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-27aec221",
+  "text": "Mission paused.",
+  "spoken": "Mission paused."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e5a6937e",
+  "text": "Go!",
+  "spoken": "Go!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-30f56cb0",
+  "text": "Three stars! Amazing flying!",
+  "spoken": "Three stars! Amazing flying!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-1f041222",
+  "text": "Two stars! Great job, Captain!",
+  "spoken": "Two stars! Great job, Captain!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-5bcb730e",
+  "text": "Mission complete! Well done!",
+  "spoken": "Mission complete! Well done!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-16686265",
+  "text": "A new best score!",
+  "spoken": "A new best score!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-933ccd96",
+  "text": "You got a new planet card!",
+  "spoken": "You got a new planet card!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fd0b8463",
+  "text": "Bonus question!",
+  "spoken": "Bonus question!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c1369fe7",
+  "text": "Yes! That’s right!",
+  "spoken": "Yes! That's right!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-febf818a",
+  "text": "That’s it!",
+  "spoken": "That's it!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e701a603",
+  "text": "Not quite. Try another one!",
+  "spoken": "Not quite. Try another one!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-d9d43e32",
+  "text": "A souvenir for your space shelf!",
+  "spoken": "A souvenir for your space shelf!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-38bdbe06",
+  "text": "Finish this mission to get this card!",
+  "spoken": "Finish this mission to get this card!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e140ab6b",
+  "text": "Finish missions to fill your shelf with souvenirs!",
+  "spoken": "Finish missions to fill your shelf with souvenirs!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-cf8eb3a8",
+  "text": "Here are all the planet cards and souvenirs you collected!",
+  "spoken": "Here are all the planet cards and souvenirs you collected!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-defdfa9d",
+  "text": "The end! You explored eleven worlds and found the Bloops’ secret city. You are a true space explorer!",
+  "spoken": "The end! You explored eleven worlds and found the Bloops' secret city. You are a true space explorer!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4b058728",
+  "text": "Settings",
+  "spoken": "Settings"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-2ded316f",
+  "text": "Splash! We made it into the ocean! Submarine mode, go!",
+  "spoken": "Splash! We made it into the ocean! Submarine mode, go!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e4b48159",
+  "text": "Keep tapping! We’re drilling through the ice!",
+  "spoken": "Keep tapping! We're drilling through the ice!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-df43a34a",
+  "text": "Uh oh! A dust storm is coming! Follow the glowing rocks!",
+  "spoken": "Uh oh! A dust storm is coming! Follow the glowing rocks!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-e5ff26d4",
+  "text": "Wind blowing right!",
+  "spoken": "Wind blowing right!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-2342e9eb",
+  "text": "Wind blowing left!",
+  "spoken": "Wind blowing left!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-d9e94b14",
+  "text": "Missed it! It will come around again.",
+  "spoken": "Missed it! It will come around again."
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-59a7d79c",
+  "text": "Stuck? Tap reset to start this one again!",
+  "spoken": "Stuck? Tap reset to start this one again!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-ccda2ef2",
+  "text": "Try up!",
+  "spoken": "Try up!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-7bf391f9",
+  "text": "Try down!",
+  "spoken": "Try down!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-2aaeead2",
+  "text": "Try left!",
+  "spoken": "Try left!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-9c4b8b5b",
+  "text": "Try right!",
+  "spoken": "Try right!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-c2ceda87",
+  "text": "You found one!",
+  "spoken": "You found one!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-f1b44893",
+  "text": "Very warm! It’s close!",
+  "spoken": "Very warm! It's close!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-a1ea4767",
+  "text": "Warm. Getting closer!",
+  "spoken": "Warm. Getting closer!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-01ab0465",
+  "text": "Cold. Try somewhere else!",
+  "spoken": "Cold. Try somewhere else!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-bc336261",
+  "text": "Too close to the Sun! Fly higher!",
+  "spoken": "Too close to the Sun! Fly higher!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-13a05ca0",
+  "text": "Oops! Careful!",
+  "spoken": "Oops! Careful!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-db444dc2",
+  "text": "Halfway there! Keep going!",
+  "spoken": "Halfway there! Keep going!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-698b191c",
+  "text": "Almost there!",
+  "spoken": "Almost there!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-0b07a073",
+  "text": "Pluto’s heart",
+  "spoken": "Pluto's heart"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-027d81e8",
+  "text": "Charon",
+  "spoken": "Charon"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-eed90f94",
+  "text": "Charon is Pluto’s biggest moon. They spin around each other like dance partners!",
+  "spoken": "Charon is Pluto's biggest moon. They spin around each other like dance partners!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-0b47d0d8",
+  "text": "Ice mountains",
+  "spoken": "Ice mountains"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-0e69aade",
+  "text": "Pluto’s mountains are made of water ice, frozen hard as rock!",
+  "spoken": "Pluto's mountains are made of water ice, frozen hard as rock!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-65578454",
+  "text": "Blue sky",
+  "spoken": "Blue sky"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f13d230f",
+  "text": "Pluto has a thin, hazy blue sky!",
+  "spoken": "Pluto has a thin, hazy blue sky!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-fe242c01",
+  "text": "Nix and Hydra",
+  "spoken": "Nix and Hydra"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-07f41255",
+  "text": "Pluto has five moons. Nix and Hydra are two of the little ones!",
+  "spoken": "Pluto has five moons. Nix and Hydra are two of the little ones!"
+ },
+ {
+  "voice": "cosmo",
+  "key": "cosmo-8d09d22b",
+  "text": "Arrokoth",
+  "spoken": "Arrokoth"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bb58a994",
+  "text": "After Pluto, New Horizons flew past Arrokoth. It looks like a snowman!",
+  "spoken": "After Pluto, New Horizons flew past Arrokoth. It looks like a snowman!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f86a812f",
+  "text": "Astronaut Badge",
+  "spoken": "Astronaut Badge"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-58f04c53",
+  "text": "An astronaut badge, for your very first trip to space!",
+  "spoken": "An astronaut badge, for your very first trip to space!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-21e2c5be",
+  "text": "Super Sunglasses",
+  "spoken": "Super Sunglasses"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-485ed553",
+  "text": "Super sunglasses! Never look right at the real Sun, though.",
+  "spoken": "Super sunglasses! Never look right at the real Sun, though."
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-686910f5",
+  "text": "Night Flashlight",
+  "spoken": "Night Flashlight"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-3971c9ba",
+  "text": "A flashlight, for Mercury’s long, dark nights!",
+  "spoken": "A flashlight, for Mercury's long, dark nights!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-25becd11",
+  "text": "Radar Dish",
+  "spoken": "Radar Dish"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-13395f3f",
+  "text": "A radar dish, to see right through Venus’s clouds!",
+  "spoken": "A radar dish, to see right through Venus's clouds!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-65c28764",
+  "text": "Toy Mars Rover",
+  "spoken": "Toy Mars Rover"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-12c0eaaf",
+  "text": "A little Mars rover, just like the real ones!",
+  "spoken": "A little Mars rover, just like the real ones!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-f41d701e",
+  "text": "Storm Telescope",
+  "spoken": "Storm Telescope"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-92e6798f",
+  "text": "A telescope, for spotting Jupiter’s Great Red Spot!",
+  "spoken": "A telescope, for spotting Jupiter's Great Red Spot!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e83da018",
+  "text": "Saturn Ring",
+  "spoken": "Saturn Ring"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-97249199",
+  "text": "A sparkly ring, just like Saturn’s!",
+  "spoken": "A sparkly ring, just like Saturn's!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-75b81f97",
+  "text": "Ice Crystal Ball",
+  "spoken": "Ice Crystal Ball"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-fa2f1297",
+  "text": "A crystal ball, as icy blue as Uranus!",
+  "spoken": "A crystal ball, as icy blue as Uranus!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-22dd8e26",
+  "text": "Neptune Diamond",
+  "spoken": "Neptune Diamond"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-bd9b98cc",
+  "text": "A real space diamond, from Neptune’s diamond rain!",
+  "spoken": "A real space diamond, from Neptune's diamond rain!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9c737cdb",
+  "text": "Pluto Postcard",
+  "spoken": "Pluto Postcard"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-94bcc006",
+  "text": "A postcard from Pluto, with a heart on it!",
+  "spoken": "A postcard from Pluto, with a heart on it!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-12dba7e8",
+  "text": "Singing Shell",
+  "spoken": "Singing Shell"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-e3175894",
+  "text": "A singing shell, a gift from Pip!",
+  "spoken": "A singing shell, a gift from Pip!"
+ },
+ {
+  "voice": "captainA",
+  "key": "captainA-be5abc1f",
+  "text": "Captain reporting for duty! Ready for launch!",
+  "spoken": "Captain reporting for duty! Ready for launch!"
+ },
+ {
+  "voice": "captainB",
+  "key": "captainB-be5abc1f",
+  "text": "Captain reporting for duty! Ready for launch!",
+  "spoken": "Captain reporting for duty! Ready for launch!"
+ }
+]
