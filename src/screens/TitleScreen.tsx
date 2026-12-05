@@ -1,5 +1,6 @@
 // The title screen: the rocket chases the bubble ship past Earth and Saturn.
 import { useEffect } from 'react';
+import { useOffline } from '../offline';
 import { sfx } from '../audio/sfx';
 import { say } from '../audio/voice';
 import { AlienShip, Rocket } from '../art/Characters';
@@ -54,6 +55,24 @@ export function TitleScreen({ captain, onPlay, onSettings, onSwitch }: { captain
           </button>
         )}
       </div>
+      <OfflineNote />
     </div>
   );
+}
+
+/** While the game is saving itself for offline play, say so; when it's done, say that once. */
+function OfflineNote() {
+  const o = useOffline();
+  if (o.status === 'saving') {
+    return (
+      <div className="offline-note chip" role="status">
+        <Icon name="download" size={20} />Saving for offline play… {o.percent}%
+        <span className="offline-bar"><span style={{ width: `${o.percent}%` }} /></span>
+      </div>
+    );
+  }
+  if (o.status === 'ready' && o.justFinished) {
+    return <div className="offline-note chip done" role="status"><Icon name="check" size={20} />Ready to play without internet!</div>;
+  }
+  return null;
 }

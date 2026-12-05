@@ -20,7 +20,19 @@ Each stop has its own mini-game built around that planet, plus a planet card, a 
 | 10 | Pluto | Photo Flyby | Snap each sight as it passes the camera |
 | 11 | Europa | Deep Dive | Drill through the ice, then steer the submarine to the Bloops |
 
-The game has three difficulty levels (ages 4–5, 6–7 and 8+) and room for up to four captains per device. Every line is narrated. It's a PWA, so it works offline once it has loaded.
+The game has three difficulty levels (ages 4–5, 6–7 and 8+) and room for up to four captains per device. Every line is narrated.
+
+## Playing offline on a tablet
+
+The first time the game opens, it saves everything on the device: code, pictures, every voice line, all the music and sounds (about 17 MB). While it saves, the title screen shows a progress bar, and **Ready to play without internet!** appears when it's done. Settings also show whether a device is ready under **Offline play**. After that it plays with no connection. When a new version is published, only the files that changed download again.
+
+To put it on the home screen like an app:
+
+- **Android tablet (Chrome):** open the game's address, tap **⋮**, then **Install app** or **Add to home screen**.
+- **iPad (Safari):** open the game's address, tap **Share**, then **Add to Home Screen**.
+- **Amazon Fire tablet (Silk browser):** open the game's address, tap **⋮**, then **Add to Home Screen**. Amazon Kids profiles may not allow website shortcuts; set it up from a parent profile and test it there.
+
+Keep the internet on until it says it's ready, then turn on airplane mode and open it once to check.
 
 ## Run it
 

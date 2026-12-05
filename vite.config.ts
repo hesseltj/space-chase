@@ -23,8 +23,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Pictures and code are cached up front; voices and music are cached the first time they play.
-        globPatterns: ['**/*.{js,css,html,woff2,webp,png,svg}'],
+        // Everything is saved the first time the game opens, voices and music included, so it all plays
+        // offline. Updates only download the files that changed.
+        globPatterns: ['**/*.{js,css,html,woff2,webp,png,svg,mp3}'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         runtimeCaching: [
           {
