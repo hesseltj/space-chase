@@ -496,3 +496,15 @@
   .report-cosmo { display: none; }
   .brief-cosmo { display: none; }
 }
+
+/* ---------- Offline saving ---------- */
+.offline-note {
+  position: absolute; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 2;
+  font-size: 15px; padding: 8px 14px 12px; flex-wrap: wrap; justify-content: center; animation: rise-in 0.6s ease-out both;
+}
+.offline-note.done { padding-bottom: 8px; color: #b8ffd9; border-color: rgba(120, 255, 180, 0.45); animation: rise-in 0.6s ease-out both, offline-fade 0.6s ease-in 5s forwards; }
+.offline-bar { position: absolute; left: 14px; right: 14px; bottom: 5px; height: 3px; border-radius: 3px; background: rgba(255, 255, 255, 0.15); overflow: hidden; }
+.offline-bar > span { display: block; height: 100%; background: var(--cyan); transition: width 0.8s ease; }
+.offline-status { font-size: 16px; color: var(--muted); line-height: 1.35; }
+.offline-status.ready { color: #b8ffd9; }
+@keyframes offline-fade { to { opacity: 0; visibility: hidden; } }
