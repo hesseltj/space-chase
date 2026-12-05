@@ -71,6 +71,19 @@ describe('story', () => {
       }
     }
   });
+
+  it('shows the solar-system map on every trip, in order, ending at the next mission', () => {
+    const trips = CHAPTERS.flatMap((ch) => ch.beats.flatMap((b) => (b.route ? [b.route] : [])));
+    trips.forEach(([from, to], i) => {
+      expect(from).not.toBe(to);
+      if (i > 0) expect(from, `trip ${i}`).toBe(trips[i - 1][1]);
+    });
+    // Chapter i plays before mission i, so its last trip lands on that mission's world.
+    for (let i = 1; i < LEVELS.length; i++) {
+      const last = CHAPTERS[i].beats.filter((b) => b.route).at(-1);
+      expect(last?.route?.[1], CHAPTERS[i].title).toBe(LEVELS[i].id);
+    }
+  });
 });
 
 describe('voices', () => {

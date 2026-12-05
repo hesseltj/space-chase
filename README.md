@@ -4,7 +4,7 @@ An animated story game about the solar system for kids aged 4 and up.
 
 A mystery ship zooms past the Space Base, and the captain and Cosmo the robot chase it across the solar system. They nearly fall into the Sun, then follow it out planet by planet. At Jupiter they lose it and keep searching all the way to Pluto. Then they work out where it really went: Europa, where the Bloops live in the ocean under the ice.
 
-Each stop has its own mini-game built around that planet, plus a planet card, a quiz and a souvenir for the shelf.
+Each stop has its own mini-game built around that planet, plus a planet card, a quiz and a souvenir for the shelf. Whenever the crew flies on to a new world, a map of the solar system shows the rocket's route and where that planet sits in line from the Sun.
 
 | # | Planet | Mission | How you play |
 |---|--------|---------|--------------|

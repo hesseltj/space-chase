@@ -1,9 +1,10 @@
 // The Space Chase story, told in short "beats" between missions. Chapter i plays before mission i
 // (chapter 0 is the prologue) and the last chapter is the ending. {name} becomes the kid's name.
+import type { LevelId } from './ids';
 import type { BodyId } from './types';
 
 export type Speaker = 'narrator' | 'captain' | 'cosmo' | 'zib' | 'pip' | 'bloops';
-export type SceneId = 'base' | 'space' | 'sun' | 'clouds' | 'mars' | 'asteroids' | 'ice' | 'wind' | 'pluto' | 'europa' | 'city';
+export type SceneId = 'base' | 'space' | 'sun' | 'clouds' | 'mars' | 'asteroids' | 'ice' | 'wind' | 'pluto' | 'europa' | 'city' | 'map';
 export type ActorKind =
   | 'ship' | 'alien' | 'cosmo' | 'captain' | 'zib' | 'pip' | 'shell' | 'bloops' | 'planet' | 'rock' | 'diamonds' | 'sunDot';
 export type Anim =
@@ -37,6 +38,8 @@ export interface Beat {
   mood?: Mood;
   fx?: Fx;
   sfx?: StorySfx;
+  /** For the solar-system map: the rocket flies from the first place to the second. */
+  route?: [LevelId, LevelId];
 }
 
 export interface Chapter { title: string; beats: Beat[] }
@@ -47,6 +50,9 @@ const cosmo = (x: number, y: number, size = 18, anim: Anim = 'bob'): Actor => ({
 const ship = (x: number, y: number, size = 24, anim: Anim = 'bob', rot = 0): Actor => ({ kind: 'ship', x, y, size, anim, rot });
 const alien = (x: number, y: number, size = 14, anim: Anim = 'bob'): Actor => ({ kind: 'alien', x, y, size, anim });
 const planet = (body: BodyId, x: number, y: number, size: number, anim: Anim = 'none'): Actor => ({ kind: 'planet', body, x, y, size, anim });
+
+/** The solar-system map, with the rocket flying from one world to the next. */
+const map = (from: LevelId, to: LevelId, text: string): Beat => ({ scene: 'map', actors: [], who: 'narrator', sfx: 'whoosh', route: [from, to], text });
 
 const crewAtBase = [captain(36, 64), cosmo(56, 68), ship(82, 48, 46, 'none')];
 
@@ -78,6 +84,7 @@ export const CHAPTERS: Chapter[] = [
         text: 'There’s the bubble ship! Full speed ahead!' },
       { scene: 'space', actors: [planet('earth', 50, 118, 130), ship(50, 40, 24, 'shake', 60)], who: 'narrator', fx: 'shake', sfx: 'boost',
         text: 'The rocket zooms faster… and faster… and FASTER!' },
+      map('earth', 'sun', 'Oh no! The rocket zooms the wrong way, past Venus and Mercury, right toward the Sun!'),
       { scene: 'sun', actors: [ship(50, 30, 20, 'pulled', 160)], who: 'cosmo', mood: 'worried', fx: 'alarm', sfx: 'alarm',
         text: 'Uh-oh! Beep beep! We went too fast and flew way off course!' },
       { scene: 'sun', actors: [ship(50, 30, 20, 'pulled', 160)], who: 'cosmo', mood: 'worried', fx: 'heat',
@@ -94,6 +101,7 @@ export const CHAPTERS: Chapter[] = [
         text: 'My circuits are toasty! The Sun is a giant ball of super hot, glowing gas.' },
       { scene: 'space', actors: [planet('sun', 6, 80, 70), ship(40, 44, 18), planet('mercury', 74, 56, 24), alien(78, 36, 9)], who: 'cosmo',
         text: 'Look! The bubble ship is heading to Mercury, the closest planet to the Sun!' },
+      map('sun', 'mercury', 'Mercury is the first planet from the Sun. It’s the smallest planet, too!'),
       { scene: 'space', actors: [planet('mercury', 55, 55, 60, 'pop')], who: 'narrator',
         text: 'Mercury’s days are hotter than an oven, and its nights are colder than any freezer!' },
       { scene: 'space', actors: [planet('mercury', 55, 55, 60), ship(22, 30, 16)], who: 'captain',
@@ -107,6 +115,7 @@ export const CHAPTERS: Chapter[] = [
         text: 'The aliens left Mercury! Where did they go?' },
       { scene: 'space', actors: [planet('mercury', 12, 70, 18), ship(40, 40, 18), planet('venus', 76, 54, 46, 'glow')], who: 'cosmo', sfx: 'ping',
         text: 'My scanner says… Venus! The next planet out from the Sun.' },
+      map('mercury', 'venus', 'Venus is the second planet from the Sun, and the hottest planet of all!'),
       { scene: 'clouds', actors: [ship(50, 42, 22)], who: 'narrator',
         text: 'Venus is wrapped in thick yellow clouds. You can’t see the ground at all!' },
       { scene: 'clouds', actors: [ship(50, 42, 22), cosmo(80, 70, 16, 'pop')], who: 'cosmo', sfx: 'ping',
@@ -117,12 +126,14 @@ export const CHAPTERS: Chapter[] = [
   {
     title: 'Home Sweet Home',
     beats: [
+      map('venus', 'earth', 'On to the third planet from the Sun. Can you guess which one it is?'),
       { scene: 'space', actors: [planet('earth', 52, 56, 44), planet('moon', 80, 30, 11), ship(18, 38, 16)], who: 'captain', mood: 'cheer',
         text: 'Hey, that’s Earth! Hi, everybody back home!' },
       { scene: 'space', actors: [planet('earth', 52, 56, 44), planet('moon', 80, 30, 11, 'pop'), ship(18, 38, 16)], who: 'cosmo',
         text: 'And there’s the Moon! It goes around Earth, just like Earth goes around the Sun.' },
       { scene: 'space', actors: [planet('earth', 52, 56, 44), planet('moon', 80, 30, 11), ship(18, 38, 16), alien(50, 20, 12, 'zoom')], who: 'narrator',
         sfx: 'whoosh', text: 'But the bubble ship zooms right past Earth… toward a red planet!' },
+      map('earth', 'mars', 'Mars is the fourth planet from the Sun. It looks red because its dirt is rusty!'),
       { scene: 'space', actors: [planet('mars', 62, 56, 50), alien(60, 26, 10, 'drop'), ship(16, 30, 14)], who: 'captain',
         text: 'It’s landing on Mars! After them!' },
       { scene: 'mars', actors: [cosmo(30, 62, 18)], who: 'cosmo',
@@ -134,6 +145,7 @@ export const CHAPTERS: Chapter[] = [
   {
     title: 'The Giant Planet',
     beats: [
+      map('mars', 'jupiter', 'The bubble ship zooms away from Mars, out toward the fifth planet from the Sun.'),
       { scene: 'asteroids', actors: [ship(30, 50, 20, 'dodge', 90)], who: 'narrator',
         text: 'Next, the chase leads into the asteroid belt, a giant ring of space rocks!' },
       { scene: 'asteroids', actors: [ship(30, 50, 20, 'shake', 90)], who: 'cosmo', mood: 'worried', fx: 'shake', sfx: 'bump',
@@ -160,6 +172,7 @@ export const CHAPTERS: Chapter[] = [
         text: 'Don’t give up, Cosmo! Maybe they kept flying away from the Sun.' },
       { scene: 'space', actors: [planet('jupiter', 50, 60, 66), cosmo(24, 46, 22, 'pop'), captain(76, 46, 26)], who: 'cosmo',
         text: 'Good idea! Next stop: Saturn, the planet with the beautiful rings!' },
+      map('jupiter', 'saturn', 'Saturn is the sixth planet from the Sun, and the second biggest.'),
       { scene: 'space', actors: [planet('saturn', 58, 52, 62, 'pop'), ship(14, 30, 12)], who: 'narrator',
         text: 'Saturn’s rings are made of billions of chunks of ice and rock. Let’s zoom along them and look for clues!' },
     ],
@@ -169,6 +182,7 @@ export const CHAPTERS: Chapter[] = [
     beats: [
       { scene: 'space', actors: [planet('saturn', 14, 70, 26), ship(46, 40, 18)], who: 'cosmo',
         text: 'No aliens on Saturn. But I counted SO many moons. More than 200!' },
+      map('saturn', 'uranus', 'On to the seventh planet from the Sun, an icy blue-green giant!'),
       { scene: 'space', actors: [planet('uranus', 62, 52, 50, 'roll'), ship(18, 30, 14)], who: 'captain', mood: 'cheer',
         text: 'Hey! That planet is lying on its side!' },
       { scene: 'space', actors: [planet('uranus', 62, 52, 50, 'roll'), ship(18, 30, 14)], who: 'cosmo',
@@ -182,6 +196,7 @@ export const CHAPTERS: Chapter[] = [
   {
     title: 'Windy Neptune',
     beats: [
+      map('uranus', 'neptune', 'Neptune is the eighth planet. It’s the farthest planet from the Sun!'),
       { scene: 'space', actors: [planet('neptune', 60, 54, 56, 'pop'), ship(18, 30, 14)], who: 'narrator',
         text: 'Far, far away, the rocket reaches Neptune, a deep blue planet.' },
       { scene: 'wind', actors: [ship(46, 46, 22, 'shake', 70)], who: 'cosmo', mood: 'worried', fx: 'shake', sfx: 'whoosh',
@@ -195,6 +210,7 @@ export const CHAPTERS: Chapter[] = [
   {
     title: 'The Edge of Everything',
     beats: [
+      map('neptune', 'pluto', 'The rocket keeps going, past all eight planets, out to the very edge of the map!'),
       { scene: 'space', actors: [{ kind: 'sunDot', x: 18, y: 28, size: 4 }, ship(60, 52, 16, 'bob', 270)], who: 'narrator',
         text: 'The rocket flies so far away that the Sun looks like a tiny star.' },
       { scene: 'space', actors: [planet('pluto', 58, 58, 46, 'pop'), planet('charon', 86, 26, 18)], who: 'captain',
@@ -221,6 +237,7 @@ export const CHAPTERS: Chapter[] = [
       { scene: 'pluto', actors: [captain(36, 64, 28, 'dance'), cosmo(58, 68, 16, 'dance')], who: 'captain', mood: 'cheer', fx: 'sparkle', sfx: 'cheer',
         text: 'And we lost the aliens near Jupiter! They didn’t fly away. They went HOME!' },
       { scene: 'space', actors: [ship(30, 50, 24, 'zoom', 90)], who: 'cosmo', sfx: 'boost', text: 'Turn the rocket around! Next stop: Europa!' },
+      map('pluto', 'europa', 'The rocket zooms all the way back to Jupiter, to its icy moon Europa.'),
       { scene: 'europa', actors: [ship(50, 44, 22, 'drop')], who: 'narrator',
         text: 'Europa is covered in a thick shell of ice. To find the ocean, the crew will have to drill right through it!' },
     ],
