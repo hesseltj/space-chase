@@ -255,6 +255,38 @@
 .story-dots i.on { background: rgba(255, 255, 255, 0.85); }
 .story-dots i.now { width: 26px; border-radius: 6px; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
 
+/* Solar-system travel map */
+.solar-map { position: absolute; left: max(12px, var(--safe-l)); right: max(12px, var(--safe-r)); z-index: 1; pointer-events: none; animation: fade-in 0.7s ease; }
+.solar-map > *, .solar-map > span > * { position: absolute; }
+.sm-lines { left: 0; top: 0; overflow: visible; }
+.sm-orbit { fill: none; stroke: rgba(170, 200, 255, 0.28); stroke-width: 2.5; }
+.sm-orbit.far { stroke-dasharray: 10 12; }
+.sm-orbit.to { stroke: rgba(255, 214, 102, 0.65); stroke-width: 4; }
+.sm-rock { fill: #cdb99c; }
+.sm-route-ghost { fill: none; stroke: rgba(255, 255, 255, 0.8); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 0 20; }
+.sm-route { fill: none; stroke: var(--gold); stroke-width: 9; stroke-linecap: round; filter: drop-shadow(0 0 6px rgba(255, 214, 102, 0.85)); }
+.sm-sun, .sm-planet, .sm-ring { translate: -50% -50%; }
+.sm-sun > .planet, .sm-planet > .planet { width: 100%; height: 100%; }
+.sm-sun > .planet > img { animation: sm-sun 5s ease-in-out infinite; }
+@keyframes sm-sun { 50% { filter: brightness(1.12); } }
+.sm-ring { border-radius: 50%; border: 3px solid var(--gold); box-shadow: 0 0 18px rgba(255, 214, 102, 0.75), inset 0 0 14px rgba(255, 214, 102, 0.4); animation: sm-ring 1.4s ease-in-out infinite; }
+@keyframes sm-ring { 50% { scale: 1.12; opacity: 0.5; } }
+.solar-map.arrived .sm-planet.to > .planet { animation: sm-arrive 0.7s cubic-bezier(.3, 1.8, .5, 1); }
+@keyframes sm-arrive { 40% { scale: 1.3; } }
+.sm-label { display: inline-flex; align-items: center; gap: 0.3em; white-space: nowrap; line-height: 1; font-family: var(--display); font-weight: 600; color: #d6e2ff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.9); }
+.sm-label.below { translate: -50% 0; }
+.sm-label.left { translate: -100% -50%; flex-direction: row-reverse; }
+.sm-label.right { translate: 0 -50%; }
+.sm-label.sun { translate: -50% -50%; color: #ffe2a8; }
+.sm-label b { display: grid; place-items: center; width: 1.3em; height: 1.3em; border-radius: 50%; font-size: 0.72em; background: rgba(214, 226, 255, 0.2); color: #fff; text-shadow: none; }
+.sm-label.from { color: #fff; }
+.sm-label.to { color: var(--gold); scale: 1.15; transition: scale 0.4s; }
+.sm-label.to b { background: var(--gold); color: var(--ink); }
+.sm-rocket { left: 0; top: 0; z-index: 2; filter: drop-shadow(0 0 10px rgba(124, 247, 255, 0.55)); will-change: transform; }
+.sm-rocket > svg { display: block; }
+.sm-note { right: 0; bottom: 0; font-weight: 700; color: rgba(214, 226, 255, 0.55); }
+
 /* Scene details */
 .base-cloud { height: 9%; background: radial-gradient(ellipse 30% 60% at 30% 60%, rgba(255, 214, 236, 0.55), transparent 70%), radial-gradient(ellipse 30% 70% at 55% 45%, rgba(255, 224, 240, 0.6), transparent 70%),
   radial-gradient(ellipse 28% 55% at 75% 62%, rgba(255, 210, 232, 0.5), transparent 70%); animation: cloud-drift 40s ease-in-out infinite; }

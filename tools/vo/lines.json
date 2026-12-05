@@ -96,6 +96,12 @@
   "spoken": "The rocket zooms faster... and faster... and Faster!"
  },
  {
+  "voice": "narrator",
+  "key": "narrator-9af668f0",
+  "text": "Oh no! The rocket zooms the wrong way, past Venus and Mercury, right toward the Sun!",
+  "spoken": "Oh no! The rocket zooms the wrong way, past Venus and Mercury, right toward the Sun!"
+ },
+ {
   "voice": "cosmo",
   "key": "cosmo-335c7c73",
   "text": "Uh-oh! Beep beep! We went too fast and flew way off course!",
@@ -151,6 +157,12 @@
  },
  {
   "voice": "narrator",
+  "key": "narrator-687c8afe",
+  "text": "Mercury is the first planet from the Sun. It’s the smallest planet, too!",
+  "spoken": "Mercury is the first planet from the Sun. It's the smallest planet, too!"
+ },
+ {
+  "voice": "narrator",
   "key": "narrator-8c265959",
   "text": "Mercury’s days are hotter than an oven, and its nights are colder than any freezer!",
   "spoken": "Mercury's days are hotter than an oven, and its nights are colder than any freezer!"
@@ -193,6 +205,12 @@
  },
  {
   "voice": "narrator",
+  "key": "narrator-84852d7c",
+  "text": "Venus is the second planet from the Sun, and the hottest planet of all!",
+  "spoken": "Venus is the second planet from the Sun, and the hottest planet of all!"
+ },
+ {
+  "voice": "narrator",
   "key": "narrator-a0bda77f",
   "text": "Venus is wrapped in thick yellow clouds. You can’t see the ground at all!",
   "spoken": "Venus is wrapped in thick yellow clouds. You can't see the ground at all!"
@@ -222,6 +240,12 @@
   "spoken": "Home Sweet Home"
  },
  {
+  "voice": "narrator",
+  "key": "narrator-270c3689",
+  "text": "On to the third planet from the Sun. Can you guess which one it is?",
+  "spoken": "On to the third planet from the Sun. Can you guess which one it is?"
+ },
+ {
   "voice": "captainA",
   "key": "captainA-e29b05a8",
   "text": "Hey, that’s Earth! Hi, everybody back home!",
@@ -244,6 +268,12 @@
   "key": "narrator-811d1bcb",
   "text": "But the bubble ship zooms right past Earth… toward a red planet!",
   "spoken": "But the bubble ship zooms right past Earth... toward a red planet!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-ab9a7731",
+  "text": "Mars is the fourth planet from the Sun. It looks red because its dirt is rusty!",
+  "spoken": "Mars is the fourth planet from the Sun. It looks red because its dirt is rusty!"
  },
  {
   "voice": "captainA",
@@ -274,6 +304,12 @@
   "key": "narrator-f6734da5",
   "text": "The Giant Planet",
   "spoken": "The Giant Planet"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-c25db22d",
+  "text": "The bubble ship zooms away from Mars, out toward the fifth planet from the Sun.",
+  "spoken": "The bubble ship zooms away from Mars, out toward the fifth planet from the Sun."
  },
  {
   "voice": "narrator",
@@ -373,6 +409,12 @@
  },
  {
   "voice": "narrator",
+  "key": "narrator-a99bbee9",
+  "text": "Saturn is the sixth planet from the Sun, and the second biggest.",
+  "spoken": "Saturn is the sixth planet from the Sun, and the second biggest."
+ },
+ {
+  "voice": "narrator",
   "key": "narrator-8ee5c9e3",
   "text": "Saturn’s rings are made of billions of chunks of ice and rock. Let’s zoom along them and look for clues!",
   "spoken": "Saturn's rings are made of billions of chunks of ice and rock. Let's zoom along them and look for clues!"
@@ -388,6 +430,12 @@
   "key": "cosmo-6c9ddc62",
   "text": "No aliens on Saturn. But I counted SO many moons. More than 200!",
   "spoken": "No aliens on Saturn. But I counted So many moons. More than 200!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-9d2c30e2",
+  "text": "On to the seventh planet from the Sun, an icy blue-green giant!",
+  "spoken": "On to the seventh planet from the Sun, an icy blue-green giant!"
  },
  {
   "voice": "captainA",
@@ -433,6 +481,12 @@
  },
  {
   "voice": "narrator",
+  "key": "narrator-62941c9d",
+  "text": "Neptune is the eighth planet. It’s the farthest planet from the Sun!",
+  "spoken": "Neptune is the eighth planet. It's the farthest planet from the Sun!"
+ },
+ {
+  "voice": "narrator",
   "key": "narrator-f0cde18d",
   "text": "Far, far away, the rocket reaches Neptune, a deep blue planet.",
   "spoken": "Far, far away, the rocket reaches Neptune, a deep blue planet."
@@ -466,6 +520,12 @@
   "key": "narrator-37a67cc3",
   "text": "The Edge of Everything",
   "spoken": "The Edge of Everything"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-b699a15b",
+  "text": "The rocket keeps going, past all eight planets, out to the very edge of the map!",
+  "spoken": "The rocket keeps going, past all eight planets, out to the very edge of the map!"
  },
  {
   "voice": "narrator",
@@ -568,6 +628,12 @@
   "key": "cosmo-4cd060f3",
   "text": "Turn the rocket around! Next stop: Europa!",
   "spoken": "Turn the rocket around! Next stop: Europa!"
+ },
+ {
+  "voice": "narrator",
+  "key": "narrator-4c398bbb",
+  "text": "The rocket zooms all the way back to Jupiter, to its icy moon Europa.",
+  "spoken": "The rocket zooms all the way back to Jupiter, to its icy moon Europa."
  },
  {
   "voice": "narrator",

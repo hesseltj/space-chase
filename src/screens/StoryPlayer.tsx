@@ -1,6 +1,6 @@
 // Plays one story chapter like a little cartoon: painted scenes, animated characters, a voiced dialog box
 // whose words appear in time with the recording. Moves on by itself; a tap skips ahead.
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { sfx } from '../audio/sfx';
 import { fillName, lineDuration, say, stopVoice } from '../audio/voice';
 import { CaptainArt } from '../art/Captain';
@@ -14,6 +14,7 @@ import { IconButton } from '../ui/common';
 import { Icon } from '../ui/Icon';
 import { motionReduced } from '../ui/motion';
 import { useStageSize } from '../engine/hooks';
+import { SolarMap } from './SolarMap';
 
 const SFX: Record<StorySfx, () => void> = {
   whoosh: sfx.whoosh, pop: sfx.pop, shell: sfx.shell, alarm: sfx.alarm, boost: sfx.boost, ping: () => sfx.ping(0.6),
@@ -21,9 +22,9 @@ const SFX: Record<StorySfx, () => void> = {
 };
 const SCENE_BG: Record<SceneId, BgId> = {
   base: 'base-dusk', space: 'space-deep', sun: 'space-warm', clouds: 'venus-clouds', mars: 'space-warm', asteroids: 'space-violet',
-  ice: 'space-cold', wind: 'neptune-deep', pluto: 'pluto-land', europa: 'space-cold', city: 'ocean',
+  ice: 'space-cold', wind: 'neptune-deep', pluto: 'pluto-land', europa: 'space-cold', city: 'ocean', map: 'space-deep',
 };
-const SCENE_STARS: Partial<Record<SceneId, number>> = { base: 40, clouds: 0, city: 0, wind: 30, mars: 60 };
+const SCENE_STARS: Partial<Record<SceneId, number>> = { base: 40, clouds: 0, city: 0, wind: 30, mars: 60, map: 160 };
 
 export function StoryPlayer({ chapter, number, captain, onDone }: { chapter: Chapter; number: number; captain: Captain; onDone: () => void }) {
   const [i, setI] = useState(-1);
@@ -34,6 +35,19 @@ export function StoryPlayer({ chapter, number, captain, onDone }: { chapter: Cha
   const text = beat ? fillName(beat.text, captain.name) : '';
   const done = useRef(false);
   const last = i === chapter.beats.length - 1;
+  // The map fits between the top bar and the dialog box.
+  const topBar = useRef<HTMLDivElement>(null);
+  const dialog = useRef<HTMLDivElement>(null);
+  const [room, setRoom] = useState({ top: 64, bottom: 180 });
+  useLayoutEffect(() => {
+    const t = topBar.current;
+    const d = dialog.current;
+    const parent = d?.offsetParent as HTMLElement | null;
+    if (!t || !d || !parent) return;
+    const top = t.offsetTop + t.offsetHeight + 8;
+    const bottom = parent.clientHeight - d.offsetTop + 10;
+    setRoom((r) => (r.top === top && r.bottom === bottom ? r : { top, bottom }));
+  }, [i, w, h]);
 
   // Title card, then the first beat.
   useEffect(() => {
@@ -57,7 +71,8 @@ export function StoryPlayer({ chapter, number, captain, onDone }: { chapter: Cha
     const started = performance.now();
     const t = setInterval(() => {
       const f = Math.min(1, (performance.now() - started) / 1000 / Math.max(0.6, secs * 0.92));
-      setShown(Math.ceil(f * text.length));
+      // Never take back words a tap already revealed.
+      setShown((cur) => Math.max(cur, Math.ceil(f * text.length)));
       if (f >= 1) clearInterval(t);
     }, 33);
     return () => { alive = false; clearInterval(t); };
@@ -96,6 +111,7 @@ export function StoryPlayer({ chapter, number, captain, onDone }: { chapter: Cha
         <div className={`story-world ${beat?.fx === 'shake' ? 'fx-shake' : ''}`} key={beat?.fx === 'shake' ? `shake${i}` : 'world'}>
           <Scene id={scene} />
           {beat && u > 0 && beat.actors.map((a, k) => <ActorView key={`${i}-${k}-${a.kind}`} actor={a} u={u} captain={captain} beat={beat} />)}
+          {beat?.route && <SolarMap key={i} from={beat.route[0]} to={beat.route[1]} look={captain.look} top={room.top} bottom={room.bottom} />}
         </div>
         {beat?.fx && beat.fx !== 'shake' && <FxLayer key={`fx${i}`} fx={beat.fx} />}
         {i === -1 && (
@@ -107,7 +123,7 @@ export function StoryPlayer({ chapter, number, captain, onDone }: { chapter: Cha
         )}
       </div>
       {beat && (
-        <div className={`dialog panel who-${beat.who}`} key={i}>
+        <div className={`dialog panel who-${beat.who}`} key={i} ref={dialog}>
           <div className="dialog-face"><Face who={beat.who} mood={beat.mood} captain={captain} /></div>
           <div className="dialog-body">
             <span className="dialog-name">{beat.who === 'captain' ? `Captain ${captain.name}` : SPEAKER_NAME[beat.who]}</span>
@@ -119,7 +135,7 @@ export function StoryPlayer({ chapter, number, captain, onDone }: { chapter: Cha
           <span className={`dialog-next ${shown >= text.length ? 'on' : ''}`}><Icon name={last ? 'check' : 'next'} size={30} /></span>
         </div>
       )}
-      <div className="story-top" onClick={(e) => e.stopPropagation()}>
+      <div className="story-top" ref={topBar} onClick={(e) => e.stopPropagation()}>
         <span className="story-dots">{chapter.beats.map((_, k) => <i key={k} className={k < i ? 'on' : k === i ? 'now' : ''} />)}</span>
         {beat && <IconButton icon="replay" label="Say it again" onClick={() => void say(beat.text, beat.who)} />}
         <button className="btn small ghost" onClick={() => { sfx.tap(); finish(); }}>Skip<Icon name="skip" size={20} /></button>

@@ -59,7 +59,8 @@ export function BlastOff({ captain, tier, onWin, onQuit }: LevelGameProps) {
       if (s.nextStar <= 0) {
         s.nextStar = rand(0.55, 0.9);
         s.made++;
-        spawn({ kind: 'star', x: rand(0.1, 0.9), y: -0.08, vx: 0, vy: 0, r: 0.055 });
+        // Stars appear within reach of the rocket and fall a bit slower than everything else.
+        spawn({ kind: 'star', x: clamp(s.x + rand(-0.32, 0.32), 0.1, 0.9), y: -0.08, vx: 0, vy: -speed * 0.3, r: 0.06 });
       }
       s.nextHaz -= dt;
       if (s.nextHaz <= 0) {
@@ -93,9 +94,16 @@ export function BlastOff({ captain, tier, onWin, onQuit }: LevelGameProps) {
       o.x += o.vx * dt;
       o.y += (speed + o.vy) * dt;
       if (o.gone || o.kind === 'cloud' || o.kind === 'iss') continue;
-      const dx = o.x * w - shipX;
-      const dy = o.y * h - shipY;
-      const reach = (o.r + 0.05) * u;
+      let dx = o.x * w - shipX;
+      let dy = o.y * h - shipY;
+      // A gentle pull draws nearby stars into the rocket.
+      if (o.kind === 'star' && !o.gone && dx * dx + dy * dy < (0.3 * u) ** 2) {
+        o.x = approach(o.x, shipX / w, 3.5, dt);
+        o.y = approach(o.y, shipY / h, 3.5, dt);
+        dx = o.x * w - shipX;
+        dy = o.y * h - shipY;
+      }
+      const reach = (o.r + 0.06) * u;
       if (dx * dx + dy * dy > reach * reach) continue;
       if (o.kind === 'star') {
         o.gone = true; s.got++; sfx.collect(); add(o.x * w, o.y * h, '+1 ⭐');
