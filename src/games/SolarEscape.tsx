@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { sfx } from '../audio/sfx';
 import { Rocket } from '../art/Characters';
 import { GameFrame } from '../engine/GameFrame';
-import { byTier, clamp, lerp, rand, useFacts, useKeys, useLoop, useMission, usePointer, usePops, useStageSize } from '../engine/hooks';
+import { approach, byTier, clamp, lerp, rand, useFacts, useKeys, useLoop, useMission, usePointer, usePops, useStageSize } from '../engine/hooks';
 import { Sprite } from '../engine/Sprite';
 import { LEVEL_BY_ID } from '../content/levels';
 import type { LevelGameProps, Stars } from '../content/types';
@@ -72,7 +72,8 @@ export function SolarEscape({ captain, tier, onWin, onQuit }: LevelGameProps) {
       if (s.nextIce <= 0) {
         s.nextIce = rand(1.0, 1.6);
         s.made++;
-        s.ice.push({ id: ++s.id, x: 1.08, y: rand(0.14, surf - 0.14) });
+        // Ice turns up near the rocket's height, so it can be reached.
+        s.ice.push({ id: ++s.id, x: 1.08, y: clamp(s.y + rand(-0.22, 0.22), 0.16, surf - 0.16) });
       }
     }
     for (const f of s.flares) {
@@ -83,8 +84,13 @@ export function SolarEscape({ captain, tier, onWin, onQuit }: LevelGameProps) {
       if (Math.abs((f.x - shipX) * w) < halfW && s.y * h > top * h - 0.03 * u && flareHeight(f.age) > 0.3) hit('Ouch, a flare!');
     }
     for (const c of s.ice) {
-      c.x -= scroll * dt;
-      if (!c.got && Math.hypot((c.x - shipX) * w, (c.y - s.y) * h) < 0.1 * u) {
+      // Ice drifts slower than the flares, and a gentle pull draws it in when the rocket is close.
+      c.x -= scroll * 0.7 * dt;
+      if (Math.hypot((c.x - shipX) * w, (c.y - s.y) * h) < 0.28 * u) {
+        c.x = approach(c.x, shipX, 3, dt);
+        c.y = approach(c.y, s.y, 3, dt);
+      }
+      if (!c.got && Math.hypot((c.x - shipX) * w, (c.y - s.y) * h) < 0.12 * u) {
         c.got = true; s.got++; sfx.collect(); add(c.x * w, c.y * h, 'Cool! ❄️');
       }
     }

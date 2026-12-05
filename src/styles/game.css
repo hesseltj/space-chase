@@ -339,10 +339,12 @@
 
 
 /* ============ Painted scenery (tools/art/backgrounds.py) ============ */
-@keyframes sp-bulb { 50% { transform: scale(1.15); filter: brightness(1.25); } }
+/* Use scale/rotate, not transform: game sprites are positioned with an inline transform, and an animated
+   transform would replace it and throw them across the screen. */
+@keyframes sp-bulb { 50% { scale: 1.15; filter: brightness(1.25); } }
 @keyframes sp-light { 50% { opacity: 0.35; } }
 @keyframes sp-bounce { 50% { translate: 0 -10px; } }
-@keyframes sp-rot { to { transform: rotate(360deg); } }
+@keyframes sp-rot { to { rotate: 360deg; } }
 
 /* Earth */
 .sp-sky { position: absolute; inset: 0; background: #5fb4ff url('/img/bg/sky-tall.webp') center bottom / 100% auto no-repeat; }
